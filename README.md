@@ -1,5 +1,5 @@
 # CISC7204 Class B Team 04 Final Project Archive
-**Team Members
+**Team Members**
 Huang Linjie
 Bao Jiaming
 Zhu Kerui
@@ -137,6 +137,7 @@ The Notebook performs the following operations in order:
 ### Expected cleaning counts
 
 | Cleaning stage | Expected records |
+|---|---|
 | Original source records | 10,153 |
 | 1990–2024 country/territory records in six OWID regions | 7,230 |
 | Valid obesity records for regional trend analysis | 6,965 |
@@ -332,6 +333,7 @@ Successful regeneration confirms that the results do not depend on manually edit
 ### 11.1 Dataset counts
 
 | Verification item | Expected value |
+|---|---|
 | Original records | 10,153 |
 | Six-region country-year records for 1990–2024 | 7,230 |
 | Regional-obesity analysis records | 6,965 |
@@ -342,6 +344,7 @@ Successful regeneration confirms that the results do not depend on manually edit
 ### 11.2 Benchmark-year correlations
 
 | Year | Valid n | Pearson r using log10 GDP | Spearman rho |
+|---|---|---|---|
 | 1990 | 182 | approximately 0.42 | approximately 0.63 |
 | 2000 | 187 | approximately 0.44 | approximately 0.59 |
 | 2010 | 187 | approximately 0.43 | approximately 0.54 |
@@ -359,6 +362,7 @@ The Pearson series should reach a peak of approximately **0.45 in 2006**. Minor 
 The workbook consolidates the detailed verification outputs. The expected worksheets are:
 
 | Worksheet | Contents |
+|---|---|
 | `Cleaning Counts` | Record counts at the main cleaning stages. |
 | `Missing Summary` | Missing-value counts and percentages. |
 | `EDA Statistics` | Descriptive statistics for obesity, GDP, and log10 GDP. |
