@@ -1,13 +1,17 @@
-# CISC7204 Class B Team 04 Final Project Archive
-**Team Members**
-Huang Linjie
-Bao Jiaming
-Zhu Kerui
-Huang Liwen
-Nguyen Le Hong Anh
-Wong Mei Kei
+# CISC7204 Class B Team 04 Final Report
+## Team Members
+- Huang Linjie
+- Bao Jiaming
+- Zhu Kerui
+- Huang Liwen
+- Nguyen Le Hong Anh
+- **Wong Mei Kei**
 
 ## Economic Development and Obesity: A Global Cross-Country and Regional Analysis from 1990 to 2024
+
+### 🎥 Project Demo
+
+[▶️ Click here to watch the project demo Video](https://youtu.be/oDzsbP5Y5Gg)
 
 This archive contains the complete data, code, Jupyter Notebook, results, codebook, and visualisations required to reproduce Team 04's final data-science project.
 
@@ -377,7 +381,7 @@ The workbook consolidates the detailed verification outputs. The expected worksh
 
 ### Figure 1
 
-**File:** `figures/fig1_benchmark_scatter.png`
+![Figure 1](figures/fig1_benchmark_scatter.png)
 
 Five benchmark-year scatter panels compare GDP per capita and adult obesity prevalence. Each panel contains country or territory observations, regional colours, a fitted line, Pearson r, and the valid sample size.
 
@@ -385,7 +389,7 @@ Five benchmark-year scatter panels compare GDP per capita and adult obesity prev
 
 ### Figure 2
 
-**File:** `figures/fig2_annual_correlation.png`
+![Figure 2](figures/fig2_annual_correlation.png)
 
 This line chart presents annual Pearson and Spearman correlations from 1990 to 2024.
 
@@ -393,7 +397,7 @@ This line chart presents annual Pearson and Spearman correlations from 1990 to 2
 
 ### Figure 3
 
-**File:** `figures/fig3_regional_median_obesity.png`
+![Figure 3](figures/fig3_regional_median_obesity.png)
 
 This line chart presents annual median adult obesity prevalence for six world regions.
 
@@ -483,11 +487,9 @@ Check that:
 
 ---
 
-## 18. Public Repository and Demo Video
+## 18. Public Repository 
 
 **Public GitHub repository:** (https://github.com/WONGMEIKEIMiki/CISC7204-Class-B-Team-04-Final-Project.git)
-
-**Project demo video:** (https://youtu.be/oDzsbP5Y5Gg)
 
 
 ---
