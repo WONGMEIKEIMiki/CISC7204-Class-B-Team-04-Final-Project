@@ -1,4 +1,14 @@
 # CISC7204 Class B Team 04 Final Report
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.x">
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas Data Analysis">
+  <img src="https://img.shields.io/badge/SciPy-Statistical%20Analysis-8CAAE6?style=flat&logo=scipy&logoColor=white" alt="SciPy Statistical Analysis">
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat" alt="Matplotlib Visualization">
+  <img src="https://img.shields.io/badge/Status-Completed-2EA44F?style=flat" alt="Status: Completed">
+</p>
+
 ## Team Members
 - Huang Linjie
 - Bao Jiaming
