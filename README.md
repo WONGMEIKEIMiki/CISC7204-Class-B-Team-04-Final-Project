@@ -19,9 +19,15 @@
 
 ## Economic Development and Obesity: A Global Cross-Country and Regional Analysis from 1990 to 2024
 
-### 🎥 Project Demo
+### 🎥 Project Videos
+### Team Project Demonstration
+[▶️ Click here to watch the Team Project Demonstration](https://youtu.be/oDzsbP5Y5Gg)
 
-[▶️ Click here to watch the project demo Video](https://youtu.be/oDzsbP5Y5Gg)
+### Individual Data Storytelling Presentation
+[▶️ Click here to watch the Individual Data Storytelling Presentation](https://youtu.be/hnRyWzi8FGE)
+
+### Individual Technical Demonstration
+[▶️ Click here to watch the Individual Technical Demonstration](https://youtu.be/znTo5zdTkPM)
 
 This archive contains the complete data, code, Jupyter Notebook, results, codebook, and visualisations required to reproduce Team 04's final data-science project.
 
@@ -44,7 +50,7 @@ The analysis addresses this question through three complementary components:
 ## 2. Archive Contents
 
 ```text
-cisc7204-Class_B-Team_04-FinalProjectArchive/
+cisc7204-Class_B-Team_04-FinalProject/
 ├── README.md
 ├── requirements.txt
 ├── data/
